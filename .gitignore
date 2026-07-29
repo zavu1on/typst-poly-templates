@@ -1,0 +1,5 @@
+# Times New Roman (proprietary Monotype/Microsoft font - cannot be redistributed)
+assets/fonts/Times New Roman/
+
+# Compiled documents
+*.pdf

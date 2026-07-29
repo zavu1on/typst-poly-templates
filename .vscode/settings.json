@@ -1,0 +1,6 @@
+{
+  "tinymist.fontPaths": [
+    "${workspaceFolder}/assets/fonts/Times New Roman",
+    "${workspaceFolder}/assets/fonts/New Computer Modern"
+  ]
+}

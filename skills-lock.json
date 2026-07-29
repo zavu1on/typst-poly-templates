@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "skills": {
+    "typst": {
+      "source": "lucifer1004/claude-skill-typst",
+      "sourceType": "github",
+      "skillPath": "skills/typst/SKILL.md",
+      "computedHash": "e27bb305d03cc3e141080d2f837b1780e4b9fedcc6e6b293726ec7dd945f184e"
+    },
+    "typst-paper": {
+      "source": "bahayonghang/academic-writing-skills",
+      "sourceType": "github",
+      "skillPath": "academic-writing-skills/typst-paper/SKILL.md",
+      "computedHash": "26c2d3dbba7479c955e6a0c50d4dbae45dfbf625c5e6844aa9eb09dfeaaa54f3"
+    }
+  }
+}
